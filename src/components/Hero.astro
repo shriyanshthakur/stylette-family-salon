@@ -1,0 +1,117 @@
+---
+// src/components/Hero.astro
+---
+
+<section id="hero" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-brand-charcoal-dark">
+  <!-- Soft gold background glow effects -->
+  <div class="absolute top-1/4 left-1/10 w-96 h-96 bg-brand-gold/5 rounded-full blur-[120px] pointer-events-none"></div>
+  <div class="absolute bottom-1/4 right-1/10 w-[450px] h-[450px] bg-brand-gold/5 rounded-full blur-[150px] pointer-events-none"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      
+      <!-- Column 1: Editorial Branding Copy -->
+      <div class="lg:col-span-7 space-y-8 animate-fade-in-up text-left">
+        
+        <!-- Google Review Star Rating Badge -->
+        <div class="inline-flex items-center space-x-3 bg-brand-charcoal-light/85 border border-brand-gold/25 px-4 py-2 rounded-full shadow-inner shadow-brand-gold/5">
+          <div class="flex items-center text-brand-gold text-sm">
+            <span class="font-bold mr-1">4.9</span>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+              <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+            </svg>
+          </div>
+          <span class="text-xs uppercase tracking-widest text-brand-cream/90 font-medium font-sans">
+            497+ Google Reviews
+          </span>
+        </div>
+
+        <!-- Tagline Headline (Stark Editorial Sans-Serif) -->
+        <h1 class="editorial-heading text-4xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.1] tracking-wider">
+          Luxury salon care <br />
+          <span class="text-gradient-gold">for your entire</span> <br />
+          family.
+        </h1>
+
+        <!-- Short premium description -->
+        <p class="text-base sm:text-lg text-brand-cream/80 max-w-xl font-light leading-relaxed">
+          Step into Raipur's premium fashion-forward haven. Stylette merges world-class hairstyling, customized nail art, and flawless makeup under one luxurious roof, crafted for individuals of every age.
+        </p>
+
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+          <a
+            href="https://wa.me/916232513631?text=Hello%20Stylette%20Family%20Salon,%20I'd%20like%20to%20book%20a%20glam%20session!"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-8 py-4 text-xs font-bold uppercase tracking-widest text-brand-charcoal bg-gradient-gold border border-brand-gold rounded-full hover:bg-none hover:bg-transparent hover:text-brand-gold transition-all duration-300 shadow-lg shadow-brand-gold/15"
+          >
+            Reserve your session
+          </a>
+          <a
+            href="#services"
+            class="inline-flex items-center justify-center px-8 py-4 text-xs font-bold uppercase tracking-widest text-brand-cream border border-brand-cream/30 rounded-full hover:border-brand-gold hover:text-brand-gold transition-all duration-300 bg-brand-charcoal-light/40"
+          >
+            Explore Services
+          </a>
+        </div>
+
+        <!-- Tiny Footer / Ambiance Note -->
+        <div class="flex items-center space-x-6 pt-6 border-t border-brand-cream/10 max-w-lg">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-brand-gold">Hours</p>
+            <p class="text-xs text-brand-cream/70">Open Daily until 9:00 PM</p>
+          </div>
+          <div class="w-px h-8 bg-brand-cream/10"></div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-brand-gold">Followers</p>
+            <p class="text-xs text-brand-cream/70">2K+ on Instagram</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Column 2: Overlapping High-Fashion Imagery -->
+      <div class="lg:col-span-5 relative mt-8 lg:mt-0 animate-scale-in">
+        
+        <!-- Frame background -->
+        <div class="absolute -inset-4 border border-brand-gold/15 translate-x-3 translate-y-3 -z-10 rounded-xl"></div>
+        
+        <!-- Main Image (Stylist at work / hair model) -->
+        <div class="overflow-hidden rounded-xl aspect-[3/4] w-full shadow-2xl shadow-black relative group">
+          <img
+            src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=800&auto=format&fit=crop"
+            alt="Stylette High-End Hair Styling"
+            class="w-full h-full object-cover grayscale-[20%] group-hover:scale-105 group-hover:grayscale-0 transition-all duration-700 ease-out"
+            loading="eager"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal-dark via-transparent to-transparent opacity-60"></div>
+        </div>
+
+        <!-- Overlapping Offsets (Stylized Salon Interior) -->
+        <div class="absolute -bottom-8 -left-8 md:-bottom-12 md:-left-12 w-1/2 overflow-hidden rounded-xl border-4 border-brand-charcoal aspect-square shadow-2xl shadow-black group">
+          <img
+            src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=600&auto=format&fit=crop"
+            alt="Stylette Salon Ambiance"
+            class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700 ease-out"
+            loading="eager"
+          />
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>

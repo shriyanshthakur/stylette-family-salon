@@ -1,0 +1,87 @@
+---
+// src/layouts/Layout.astro
+import "../styles/global.css";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Stylette Family Salon | Luxury Family Salon in Mowa, Raipur",
+  description = "Luxury salon care for your entire family ✨. Get premium Haircare, Nail Art, and Makeup services at Stylette Family Salon, Mowa, Raipur. Over 497+ Google reviews with a 4.9-star rating. Call 062325 13631 to book your glam session.",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Primary Meta Tags -->
+    <title>{title}</title>
+    <meta name="title" content={title} />
+    <meta name="description" content={description} />
+    <meta
+      name="keywords"
+      content="Stylette Family Salon, Salon in Raipur, Best Hair Salon Raipur, Nail Art Raipur, Makeup Artist Raipur, Family Salon Raipur, Mowa Salon, Raipur Beauty Parlour"
+    />
+    <meta name="author" content="Stylette Family Salon" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://stylettefamilysalon.com/" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1200&auto=format&fit=crop" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1200&auto=format&fit=crop" />
+
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body
+    class="bg-brand-charcoal text-brand-cream font-sans antialiased min-h-screen flex flex-col overflow-x-hidden selection:bg-brand-gold selection:text-brand-charcoal"
+  >
+    <!-- Skip to main content link for keyboard accessibility -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2.5 focus:bg-brand-gold focus:text-brand-charcoal focus:font-bold focus:rounded-md focus:shadow-lg transition duration-200"
+    >
+      Skip to content
+    </a>
+
+    <slot />
+
+    <!-- Floating WhatsApp Widget -->
+    <a
+      href="https://wa.me/916232513631?text=Hello%20Stylette%20Family%20Salon,%20I'd%20like%20to%20book%20a%20glam%20session!"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 group flex items-center justify-center"
+      aria-label="Chat with Stylette Family Salon on WhatsApp"
+    >
+      <!-- Gold and Green pulsing rings -->
+      <span class="absolute inset-0 rounded-full border border-brand-gold/60 animate-ping opacity-60 pointer-events-none"></span>
+      <span class="absolute inset-0 rounded-full border-2 border-[#25D366]/35 animate-pulse pointer-events-none"></span>
+      
+      <!-- WhatsApp SVG Icon -->
+      <svg class="h-6 w-6 fill-current" viewBox="0 0 24 24">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.864-9.864.002-2.637-1.019-5.117-2.875-6.976C16.592 1.898 14.1 .876 11.458.876 6.023.876 1.6 5.295 1.597 10.732c-.001 1.693.447 3.344 1.299 4.8l-.946 3.454 3.535-.927z"/>
+      </svg>
+      
+      <!-- Hover Tooltip -->
+      <span class="absolute right-16 bg-brand-charcoal border border-brand-gold/30 text-brand-cream text-[10px] uppercase font-bold tracking-widest px-3 py-1.5 rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap shadow-lg">
+        Book Glam Session
+      </span>
+    </a>
+  </body>
+</html>

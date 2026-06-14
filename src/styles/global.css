@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Montserrat', system-ui, sans-serif;
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  --color-brand-charcoal: #0B0B0C;
+  --color-brand-charcoal-light: #161618;
+  --color-brand-charcoal-dark: #050506;
+  
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-light: #F3E5AB;
+  --color-brand-gold-dark: #AA7C11;
+
+  --color-brand-cream: #FAF6F0;
+  --color-brand-cream-dark: #E8DCC4;
+
+  /* Premium Micro-Animations */
+  --animate-fade-in: fade-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-fade-in-up: fade-in-up 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-scale-in: scale-in 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-subtle: pulse-subtle 3s ease-in-out infinite;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+/* Base Customizations */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-brand-charcoal);
+  color: var(--color-brand-cream);
+}
+
+::selection {
+  background-color: var(--color-brand-gold);
+  color: var(--color-brand-charcoal);
+}
+
+/* Custom Scrollbar Styles to match premium salon aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-charcoal);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-charcoal-light);
+  border: 1px solid var(--color-brand-gold-dark);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-gold);
+}
+
+/* Glassmorphism Header */
+.glass-header {
+  background: rgba(11, 11, 12, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+/* High-Contrast Gold Gradients */
+.text-gradient-gold {
+  background: linear-gradient(135deg, var(--color-brand-gold-light) 0%, var(--color-brand-gold) 50%, var(--color-brand-gold-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-gradient-gold {
+  background: linear-gradient(135deg, var(--color-brand-gold-dark) 0%, var(--color-brand-gold) 50%, var(--color-brand-gold-light) 100%);
+}
+
+/* Typography styles for a high-fashion, editorial feel */
+.editorial-heading {
+  font-family: var(--font-display);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.editorial-subheading {
+  font-family: var(--font-display);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}

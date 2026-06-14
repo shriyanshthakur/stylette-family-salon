@@ -1,0 +1,120 @@
+---
+// src/components/Services.astro
+const services = [
+  {
+    title: "Couture Haircare",
+    category: "Hair",
+    description: "Precision haircuts, global hair coloring, high-fashion styling, and deep nourishing keratin treatments customized for each family member.",
+    image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=600&auto=format&fit=crop",
+    features: ["Bespoke Haircuts", "Balayage & Highlights", "Keratin & Spa Infusions"]
+  },
+  {
+    title: "Bespoke Nail Art",
+    category: "Nails",
+    description: "Indulge in couture nail extensions, custom gel art patterns, and deeply pampering paraffin spa manicures and pedicures.",
+    image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=600&auto=format&fit=crop",
+    features: ["Gel & Acrylic Extensions", "Custom Nail Art Designs", "Restorative Nail Spas"]
+  },
+  {
+    title: "Elite Makeup & Glam",
+    category: "Makeup",
+    description: "From soft bridal glows to striking party makeups and celebrity-inspired glam sessions. We bring out your most confidence-boosting look.",
+    image: "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=600&auto=format&fit=crop",
+    features: ["HD Bridal Artistry", "Party Glam & Airbrush", "Lash & Brow Styling"]
+  },
+  {
+    title: "Family Grooming",
+    category: "Family",
+    description: "Specialized grooming services designed for men, women, and child-friendly hair trims, ensuring a premium experience for the entire family.",
+    image: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=600&auto=format&fit=crop",
+    features: ["Men's Classic Grooming", "Toddler & Kids Trims", "Relaxing Scalp Massages"]
+  }
+];
+---
+
+<section id="services" class="py-24 bg-brand-charcoal relative">
+  <!-- Subtle line dividers matching the Juice Salon stark grid layout -->
+  <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-brand-gold/15 to-transparent"></div>
+  
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    
+    <!-- Section Header (Editorial, stark, left-aligned) -->
+    <div class="max-w-3xl mb-16 space-y-4">
+      <span class="editorial-subheading text-xs font-bold text-brand-gold tracking-[0.25em]">
+        Elite Catalog
+      </span>
+      <h2 class="editorial-heading text-3xl sm:text-4xl font-extrabold text-white tracking-widest">
+        Our Signature Services
+      </h2>
+      <div class="w-20 h-0.5 bg-brand-gold mt-4"></div>
+      <p class="text-brand-cream/75 text-sm sm:text-base font-light max-w-2xl leading-relaxed pt-2">
+        We offer a curated menu of luxury hair, nail, and makeup services tailored to the styling desires of your entire family.
+      </p>
+    </div>
+
+    <!-- Services Grid (Large cards with overlapping features and clean borders) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+      {services.map((service) => (
+        <div class="group relative bg-brand-charcoal-light border border-brand-cream/10 rounded-xl overflow-hidden shadow-lg hover:border-brand-gold/45 transition-all duration-500 flex flex-col justify-between">
+          
+          <!-- Image Container with hover transition -->
+          <div class="overflow-hidden aspect-[16/9] w-full relative">
+            <div class="absolute top-4 left-4 z-20 bg-brand-charcoal/90 border border-brand-gold/30 px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest text-brand-gold">
+              {service.category}
+            </div>
+            <img
+              src={service.image}
+              alt={service.title}
+              class="w-full h-full object-cover group-hover:scale-105 transition-all duration-700 ease-out"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-charcoal-light to-transparent opacity-80"></div>
+          </div>
+
+          <!-- Content details -->
+          <div class="p-8 space-y-6 flex-1 flex flex-col justify-between">
+            <div class="space-y-3">
+              <h3 class="editorial-heading text-lg sm:text-xl font-bold text-white tracking-wider group-hover:text-brand-gold transition duration-300">
+                {service.title}
+              </h3>
+              <p class="text-xs sm:text-sm text-brand-cream/70 font-light leading-relaxed">
+                {service.description}
+              </p>
+            </div>
+
+            <!-- List Features -->
+            <div class="pt-4 border-t border-brand-cream/5">
+              <ul class="grid grid-cols-1 gap-2">
+                {service.features.map((feature) => (
+                  <li class="flex items-center text-xs text-brand-cream/90 font-medium">
+                    <span class="w-1.5 h-1.5 bg-brand-gold rounded-full mr-2.5 opacity-80"></span>
+                    {feature}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <!-- Bottom border glow matching client actions -->
+          <div class="h-1 w-full bg-transparent group-hover:bg-gradient-gold transition-all duration-500"></div>
+
+        </div>
+      ))}
+    </div>
+
+    <!-- Quick CTA below the grid -->
+    <div class="mt-16 text-center">
+      <p class="text-xs sm:text-sm text-brand-cream/70 font-light mb-6">
+        Looking for a custom makeover or multi-service family styling packages?
+      </p>
+      <a
+        href="tel:06232513631"
+        class="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-widest text-brand-gold border-b-2 border-brand-gold/30 pb-1 hover:border-brand-gold hover:text-brand-gold-light transition duration-300"
+      >
+        <span>Discuss styling options with our team</span>
+        <span>→</span>
+      </a>
+    </div>
+
+  </div>
+</section>
